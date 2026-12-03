@@ -1,24 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://jovanops.com/</loc>
-  </url>
-
-  <url>
-    <loc>https://jovanops.com/ai-evaluation.html</loc>
-  </url>
-
-  <url>
-    <loc>https://jovanops.com/automation.html</loc>
-  </url>
-
-  <url>
-    <loc>https://jovanops.com/beyond-technology.html</loc>
-  </url>
-
-  <url>
-    <loc>https://jovanops.com/infrastructure-labs.html</loc>
-  </url>
-
+  <url><loc>https://jovanops.com/</loc></url>
+  <url><loc>https://jovanops.com/infrastructure-labs.html</loc></url>
+  <url><loc>https://jovanops.com/automation.html</loc></url>
+  <url><loc>https://jovanops.com/ai-evaluation.html</loc></url>
+  <url><loc>https://jovanops.com/security.html</loc></url>
+  <url><loc>https://jovanops.com/business.html</loc></url>
+  <url><loc>https://jovanops.com/toolbox.html</loc></url>
+  <url><loc>https://jovanops.com/beyond-technology.html</loc></url>
+  <url><loc>https://jovanops.com/experience.html</loc></url>
+  <url><loc>https://jovanops.com/projects.html</loc></url>
+  <url><loc>https://jovanops.com/journal.html</loc></url>
 </urlset>
